@@ -1,8 +1,8 @@
-# About
+**About**
 
 This is an edited version of the project plan our team generated in response to the original specification document. The original document included diagrams that are documented elsewhere in the wiki.
 
-**Introduction:**
+# Introduction:
 
 Our team will develop models and an interactive web interface similar to https://covidactnow.org/ which allows users to choose from multiple parameters in calculating the models. Our models will be based on publicly available data from multiple sources, which we will retrieve by web-scraping, and APIs, import this data to a database, calculate statistical models, and display the data and models in a tabular format and clickable, map-based format.
  
