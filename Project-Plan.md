@@ -74,11 +74,13 @@ Meghan
 * Deployment/Github Repo management
 * Testing
 * Final Report
+
 Daniel
 * Visualizations
 * Front End Development 
 * Mid Point Report
 * Final Demo Video
+
 Amanda
 * Server
 * Model
